@@ -1,6 +1,6 @@
 # Development workflow
 
-Maintain the Flat-Torus Moduli and Geodesic Explorer as one project on `main`.
+Maintain the Flat-Torus Geodesic Reference as one project on `main`.
 
 - Work directly on `main` and push completed, validated changes to `origin/main`.
 - Do not create development branches, separate project copies, or pull requests unless

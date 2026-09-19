@@ -1,7 +1,7 @@
 [project]
-name = "flat-torus-moduli-and-geodesic-explorer"
+name = "flat-torus-geodesic-reference"
 version = "0.1.0"
-description = "An interactive computational testbed for area-one flat tori, demonstrating geodesic trajectories, closed-loop lengths, and invariance under changes of lattice representation."
+description = "An exact reference for area-one flat-torus geodesics, loop lengths, and invariance under changes of lattice representation."
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]

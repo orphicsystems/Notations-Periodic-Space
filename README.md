@@ -1,10 +1,9 @@
-# Flat-Torus Moduli and Geodesic Explorer
+# Flat-Torus Geodesic Reference
 
-An interactive computational testbed for area-one flat tori, demonstrating
-geodesic trajectories, closed-loop lengths, and invariance under changes of
-lattice representation.
+An exact computational reference for area-one flat tori, geodesic trajectories,
+closed-loop lengths, and invariance under changes of lattice representation.
 
-Short name **FTMGE**. The reusable library import is `flat_torus`.
+The reusable library import remains `flat_torus`.
 
 This is the first project in the portfolio
 
@@ -25,6 +24,7 @@ The organizing question is:
 | Equivalent descriptions | `tau -> tau+1` with matching labels `(m, n) -> (m-n, n)` leaves the length unchanged. |
 | Fundamental-domain fold | A general SL(2, Z) word in T and S reduces tau to `|Re tau| <= 1/2`, `|tau| >= 1`, with labels moving with the word. |
 | Linked explorer | A figure drawn from the same objects the tests use. |
+| Sensitivity handoff | Versioned exact flat-geodesic artifact declaring `K = 0`, arclength, unit tangent, closure, and geometry digest. |
 
 The first-release claim remains:
 
@@ -87,6 +87,7 @@ cd Flat-Torus-Moduli-and-Geodesic-Explorer
 uv run --python 3.13 python examples/quickstart.py
 uv run --python 3.13 python examples/fold.py
 uv run --python 3.13 python examples/write_validation.py
+uv run --python 3.13 python examples/write_companion_reference.py
 uv run --python 3.13 --with pytest pytest -q
 ```
 
@@ -104,7 +105,9 @@ PYTHONPATH=src pytest -q
 
 The quickstart writes `results/quickstart.md`. The fold example writes
 `results/fold.md`. `write_validation.py` writes JSON commitments under
-`validation/` for the CSE experiment harness.
+`validation/` for the CSE experiment harness. The companion example writes
+`results/flat-geodesic-reference.{json,md}` for the curved-surface sensitivity
+runtime.
 
 To draw views (optional matplotlib extra):
 
@@ -177,13 +180,15 @@ Not in this repository yet:
 The authoritative geometry remains the identified flat parallelogram.
 
 See [docs/SCOPE.md](docs/SCOPE.md) and [docs/METHODS.md](docs/METHODS.md).
+The exact cross-project boundary is documented in
+[docs/COMPANION-INTERFACE.md](docs/COMPANION-INTERFACE.md).
 
 ## Portfolio
 
 | Project | Role |
 | --- | --- |
-| Flat-Torus Moduli and Geodesic Explorer | Starting project: geometry, equivalence, and spaces of shapes. |
-| [Geodesic Flow and Jacobi-Field Testbed](https://github.com/giasonpooni/Geodesic-Flow-and-Jacobi-Field-Testbed) | Numerical companion: sensitivity of nearby geodesics. |
+| Flat-Torus Geodesic Reference | Exact flat geometry, equivalence, and spaces of shapes. |
+| [Curved-Surface Geodesic Sensitivity](https://github.com/giasonpooni/Geodesic-Flow-and-Jacobi-Field-Testbed) | Numerical companion: sensitivity of nearby geodesics and path-tolerance applications. |
 | [Construction State Estimator](https://github.com/giasonpooni/Construction-State-Estimator-for-BIM) | Consumer of report digests via the experiment harness. |
 | Translation-Surface Dynamics Explorer | Planned: explicit polygon gluing. |
 | Covariance Geometry and Geodesic Testbed | Planned independent branch. |

@@ -1,0 +1,59 @@
+{
+  "schema": "flat-geodesic-reference-v1",
+  "claim_scope": "exact-flat-geodesic-reference",
+  "source_repository": "giasonpooni/Flat-Torus-Geodesic-Reference",
+  "consumer_repository": "giasonpooni/Curved-Surface-Geodesic-Sensitivity",
+  "geometry": {
+    "tau": {
+      "re": 0.25,
+      "im": 1.25
+    },
+    "omega1": {
+      "re": 0.8944271909999159,
+      "im": 0.0
+    },
+    "omega2": {
+      "re": 0.22360679774997896,
+      "im": 1.118033988749895
+    },
+    "area": 1.0,
+    "winding": [
+      2,
+      1
+    ],
+    "start": {
+      "re": 0.1,
+      "im": 0.2
+    },
+    "cover_vector": {
+      "re": 2.0124611797498106,
+      "im": 1.118033988749895
+    },
+    "length": 2.3021728866442674,
+    "unit_tangent": {
+      "re": 0.8741572761215378,
+      "im": 0.48564293117863216
+    },
+    "closed": true,
+    "gaussian_curvature": 0.0,
+    "arclength_interval": [
+      0.0,
+      2.3021728866442674
+    ]
+  },
+  "geometry_digest": "2d32bba5447f6d59e53271850e73d7c7b5dbf9bb26d2a8fdb3094b1a23d04278",
+  "handoff": {
+    "quantity": "declared-curvature-profile",
+    "curvature_model": "constant",
+    "gaussian_curvature": 0.0,
+    "arclength_interval": [
+      0.0,
+      2.3021728866442674
+    ]
+  },
+  "limitations": [
+    "Zero local curvature does not encode quotient edge identifications.",
+    "This reference does not propagate Jacobi fields or manufacturing tolerances.",
+    "The exact closed-loop claim applies to the declared integer winding."
+  ]
+}

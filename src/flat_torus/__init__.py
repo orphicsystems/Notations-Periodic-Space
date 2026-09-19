@@ -8,6 +8,11 @@ from .checks import (
     check_translation_invariance,
     check_unit_area,
 )
+from .companion import (
+    FlatGeodesicReference,
+    flat_geodesic_reference,
+    write_companion_reference,
+)
 from .experiment import CheckRecord, ExperimentRecord
 from .first_release import run_first_release
 from .fold import (
@@ -55,6 +60,7 @@ __all__ = [
     "EdgeCrossing",
     "ExperimentRecord",
     "FoldResult",
+    "FlatGeodesicReference",
     "ModularLetter",
     "ModularMatrix",
     "ModularWord",
@@ -66,6 +72,7 @@ __all__ = [
     "act_on_tau",
     "act_on_winding",
     "fold_to_fundamental_domain",
+    "flat_geodesic_reference",
     "in_fundamental_domain",
     "check_closure",
     "check_inversion_invariance",
@@ -87,6 +94,7 @@ __all__ = [
     "translate_winding",
     "translation_matrix",
     "word_from_matrix",
+    "write_companion_reference",
     "write_report",
 ]
 
