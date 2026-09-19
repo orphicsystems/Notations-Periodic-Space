@@ -82,8 +82,8 @@ Python 3.12 or 3.13 and NumPy are required. [uv](https://docs.astral.sh/uv/)
 is the supported runner; a plain virtual environment also works.
 
 ```bash
-git clone https://github.com/giasonpooni/Flat-Torus-Moduli-and-Geodesic-Explorer.git
-cd Flat-Torus-Moduli-and-Geodesic-Explorer
+git clone https://github.com/giasonpooni/Flat-Torus-Geodesic-Reference.git
+cd Flat-Torus-Geodesic-Reference
 uv run --python 3.13 python examples/quickstart.py
 uv run --python 3.13 python examples/fold.py
 uv run --python 3.13 python examples/write_validation.py
@@ -188,11 +188,11 @@ The exact cross-project boundary is documented in
 | Project | Role |
 | --- | --- |
 | Flat-Torus Geodesic Reference | Exact flat geometry, equivalence, and spaces of shapes. |
-| [Curved-Surface Geodesic Sensitivity](https://github.com/giasonpooni/Geodesic-Flow-and-Jacobi-Field-Testbed) | Numerical companion: sensitivity of nearby geodesics and path-tolerance applications. |
+| [Curved-Surface Geodesic Sensitivity](https://github.com/giasonpooni/Curved-Surface-Geodesic-Sensitivity) | Numerical companion: sensitivity of nearby geodesics and path-tolerance applications. |
 | [Construction State Estimator](https://github.com/giasonpooni/Construction-State-Estimator-for-BIM) | Consumer of report digests via the experiment harness. |
-| Translation-Surface Dynamics Explorer | Planned: explicit polygon gluing. |
-| Covariance Geometry and Geodesic Testbed | Planned independent branch. |
-| Intrinsic Surface Geodesics Testbed | Planned discrete-geometry branch. |
+| [Translation-Surface Dynamics Explorer](https://github.com/giasonpooni/Translation-Surface-Dynamics-Explorer) | Planned: explicit polygon gluing. |
+| [Covariance Geometry and Geodesic Testbed](https://github.com/giasonpooni/Covariance-Geometry-and-Geodesic-Testbed) | Planned independent branch. |
+| [Intrinsic Surface Geodesics Testbed](https://github.com/giasonpooni/Intrinsic-Surface-Geodesics-Testbed) | Planned discrete-geometry branch. |
 
 ## License
 
