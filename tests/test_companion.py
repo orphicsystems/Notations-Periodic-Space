@@ -13,6 +13,7 @@ def test_flat_reference_owns_exact_geometry_not_jacobi_propagation() -> None:
     payload = reference.as_dict()
     assert payload["schema"] == REFERENCE_SCHEMA
     assert payload["claim_scope"] == REFERENCE_CLAIM_SCOPE
+    assert payload["consumer_repository"].endswith("-Sensitivity-Runtime")
     assert reference.gaussian_curvature == 0.0
     assert abs(reference.unit_tangent) == pytest.approx(1.0)
     assert reference.length == pytest.approx(abs(reference.cover_vector))

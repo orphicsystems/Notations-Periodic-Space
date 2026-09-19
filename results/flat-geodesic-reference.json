@@ -2,7 +2,7 @@
   "schema": "flat-geodesic-reference-v1",
   "claim_scope": "exact-flat-geodesic-reference",
   "source_repository": "giasonpooni/Flat-Torus-Geodesic-Reference",
-  "consumer_repository": "giasonpooni/Curved-Surface-Geodesic-Sensitivity",
+  "consumer_repository": "giasonpooni/Curved-Surface-Geodesic-Sensitivity-Runtime",
   "geometry": {
     "tau": {
       "re": 0.25,

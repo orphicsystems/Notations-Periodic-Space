@@ -188,7 +188,7 @@ The exact cross-project boundary is documented in
 | Project | Role |
 | --- | --- |
 | Flat-Torus Geodesic Reference | Exact flat geometry, equivalence, and spaces of shapes. |
-| [Curved-Surface Geodesic Sensitivity](https://github.com/giasonpooni/Curved-Surface-Geodesic-Sensitivity) | Numerical companion: sensitivity of nearby geodesics and path-tolerance applications. |
+| [Curved-Surface Geodesic Sensitivity](https://github.com/giasonpooni/Curved-Surface-Geodesic-Sensitivity-Runtime) | Numerical companion: sensitivity of nearby geodesics and path-tolerance applications. |
 | [Construction State Estimator](https://github.com/giasonpooni/Construction-State-Estimator-for-BIM) | Consumer of report digests via the experiment harness. |
 | [Translation-Surface Dynamics Explorer](https://github.com/giasonpooni/Translation-Surface-Dynamics-Explorer) | Planned: explicit polygon gluing. |
 | [Covariance Geometry and Geodesic Testbed](https://github.com/giasonpooni/Covariance-Geometry-and-Geodesic-Testbed) | Planned independent branch. |

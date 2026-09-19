@@ -62,7 +62,7 @@ class FlatGeodesicReference:
             "schema": REFERENCE_SCHEMA,
             "claim_scope": REFERENCE_CLAIM_SCOPE,
             "source_repository": "giasonpooni/Flat-Torus-Geodesic-Reference",
-            "consumer_repository": "giasonpooni/Curved-Surface-Geodesic-Sensitivity",
+            "consumer_repository": "giasonpooni/Curved-Surface-Geodesic-Sensitivity-Runtime",
             "geometry": geometry,
             "geometry_digest": canonical_digest(geometry),
             "handoff": {
