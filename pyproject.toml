@@ -3,8 +3,8 @@ name = "flat-torus-geodesic-reference"
 version = "0.1.0"
 description = "An exact reference for area-one flat-torus geodesics, loop lengths, and invariance under changes of lattice representation."
 readme = "README.md"
-license = "MIT"
-license-files = ["LICENSE"]
+license = "Apache-2.0"
+license-files = ["LICENSE", "LICENSE-POLICY.md", "LICENSES/*.txt"]
 requires-python = ">=3.12"
 dependencies = ["numpy>=2.0"]
 
