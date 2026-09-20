@@ -1,13 +1,17 @@
 # Flat-Torus Geodesic Reference
 
+Part of **Notation Systems' computational instrumentation and evidence infrastructure** for industrial and cyber-physical systems.
+
+[Stack map](https://github.com/giasonpooni/Computational-Instrumentation-Workbench/blob/main/docs/STACK.md) · [Component role and interfaces](docs/STACK_ROLE.md)
+
 An exact computational reference for area-one flat tori, geodesic trajectories,
 closed-loop lengths, and invariance under changes of lattice representation.
 
 The reusable library import remains `flat_torus`.
 
-This is the first project in the portfolio
-
-> Computational Geometry, Geodesic Dynamics, and Invariant Representations
+This component supplies exact flat-geometry references and representation-invariance
+checks for the instrumentation stack. Curved-surface sensitivity remains in its
+separate numerical runtime.
 
 The organizing question is:
 
