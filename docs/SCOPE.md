@@ -17,7 +17,7 @@ It does **not** claim to be a general computational-geometry platform.
 - A parallelogram figure drawn from the same `ClosedTrajectory` the
   tests use.
 
-## Out of scope until implemented and tested
+## Outside the implemented scope
 
 - Continuous paths through the upper half-plane, including hyperbolic
   geodesics of moduli space.

@@ -17,3 +17,14 @@ work/
 *.skp
 .DS_Store
 uv.lock
+
+# Local development notes and coordination
+/AGENTS.md
+/CLAUDE.md
+/.agents/
+/.claude/
+/.codex/
+/docs/*HANDOFF*
+/docs/*ROADMAP*
+/internal/
+/private/

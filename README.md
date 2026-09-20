@@ -24,7 +24,7 @@ The organizing question is:
 | Equivalent descriptions | `tau -> tau+1` with matching labels `(m, n) -> (m-n, n)` leaves the length unchanged. |
 | Fundamental-domain fold | A general SL(2, Z) word in T and S reduces tau to `|Re tau| <= 1/2`, `|tau| >= 1`, with labels moving with the word. |
 | Linked explorer | A figure drawn from the same objects the tests use. |
-| Sensitivity handoff | Versioned exact flat-geodesic artifact declaring `K = 0`, arclength, unit tangent, closure, and geometry digest. |
+| Companion artifact | Versioned exact flat-geodesic artifact declaring `K = 0`, arclength, unit tangent, closure, and geometry digest. |
 
 The first-release claim remains:
 
@@ -170,7 +170,7 @@ Delivered: one family of area-one flat tori, exact loop lengths, integer
 windings, the generators T and S, general SL(2, Z) words, a fundamental-
 domain fold, and a parallelogram renderer that does not own the metric.
 
-Not in this repository yet:
+Outside the implemented scope:
 
 - Continuous paths through moduli space, or the hyperbolic metric on the upper half-plane.
 - Translation surfaces beyond the square torus.
@@ -190,9 +190,8 @@ The exact cross-project boundary is documented in
 | Flat-Torus Geodesic Reference | Exact flat geometry, equivalence, and spaces of shapes. |
 | [Curved-Surface Geodesic Sensitivity](https://github.com/giasonpooni/Curved-Surface-Geodesic-Sensitivity-Runtime) | Numerical companion: sensitivity of nearby geodesics and path-tolerance applications. |
 | [Construction State Estimator](https://github.com/giasonpooni/Construction-State-Estimator-for-BIM) | Consumer of report digests via the experiment harness. |
-| [Translation-Surface Dynamics Explorer](https://github.com/giasonpooni/Translation-Surface-Dynamics-Explorer) | Planned: explicit polygon gluing. |
-| [Covariance Geometry and Geodesic Testbed](https://github.com/giasonpooni/Covariance-Geometry-and-Geodesic-Testbed) | Planned independent branch. |
-| [Intrinsic Surface Geodesics Testbed](https://github.com/giasonpooni/Intrinsic-Surface-Geodesics-Testbed) | Planned discrete-geometry branch. |
+
+Contributor invariants are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
