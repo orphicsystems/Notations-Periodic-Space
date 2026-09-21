@@ -18,6 +18,28 @@ The organizing question is:
 > What belongs to the underlying mathematical object, what belongs to its
 > representation, and what changes when the object itself changes?
 
+## Object and representation
+
+```mermaid
+flowchart TD
+TAU["Shape parameter tau"] --> L["Area-one lattice"]
+  W["Integer winding and start"] --> G["Lifted straight trajectory"]
+  L --> G
+  G --> E["Exact loop-length formula"]
+  G --> P["Wrapped path and edge crossings"]
+  TAU --> M["Modular representation change"]
+  W --> M
+  M --> EW["Transformed shape and winding"]
+  EW --> C["Intrinsic-length comparison"]
+  E --> C
+  P --> R["Reference experiment report"]
+  C --> R
+```
+
+Solid arrows show implemented algebra, trajectory construction and reference checks. A lattice-basis change moves winding labels with the representation. The metric belongs to the identified flat parallelogram; a curved doughnut rendering is not the underlying geometry. Exact formulas are evaluated numerically with the documented checks.
+
+[Instrumentation diagram atlas](https://github.com/giasonpooni/Computational-Instrumentation-Workbench/blob/main/docs/DIAGRAMS.md).
+
 ## What is delivered
 
 | Responsibility | What the testbed demonstrates |
