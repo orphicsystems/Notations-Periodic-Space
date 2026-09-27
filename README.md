@@ -125,6 +125,7 @@ source .venv/bin/activate
 pip install -e . pytest
 PYTHONPATH=src python examples/quickstart.py
 PYTHONPATH=src python examples/fold.py
+PYTHONPATH=src python examples/write_validation.py
 PYTHONPATH=src pytest -q
 ```
 
