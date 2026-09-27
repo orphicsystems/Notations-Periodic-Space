@@ -2,7 +2,7 @@
 
 Part of **Notation Systems' computational instrumentation and evidence infrastructure** for industrial and cyber-physical systems.
 
-[Stack map](https://github.com/giasonpooni/Computational-Instrumentation-Workbench/blob/main/docs/STACK.md) · [Component role and interfaces](docs/STACK_ROLE.md)
+[Notations Engineering Terminal (CIW)](https://github.com/giasonpooni/Notations-Engineering-Terminal) · [Stack map](https://github.com/giasonpooni/Notations-Engineering-Terminal/blob/main/docs/STACK.md) · [Component role and interfaces](docs/STACK_ROLE.md)
 
 An exact computational reference for area-one flat tori, geodesic trajectories,
 closed-loop lengths, and invariance under changes of lattice representation.
@@ -38,7 +38,7 @@ TAU["Shape parameter tau"] --> L["Area-one lattice"]
 
 Solid arrows show implemented algebra, trajectory construction and reference checks. A lattice-basis change moves winding labels with the representation. The metric belongs to the identified flat parallelogram; a curved doughnut rendering is not the underlying geometry. Exact formulas are evaluated numerically with the documented checks.
 
-[Instrumentation diagram atlas](https://github.com/giasonpooni/Computational-Instrumentation-Workbench/blob/main/docs/DIAGRAMS.md).
+[Instrumentation diagram atlas](https://github.com/giasonpooni/Notations-Engineering-Terminal/blob/main/docs/DIAGRAMS.md).
 
 ## What is delivered
 
@@ -125,7 +125,6 @@ source .venv/bin/activate
 pip install -e . pytest
 PYTHONPATH=src python examples/quickstart.py
 PYTHONPATH=src python examples/fold.py
-PYTHONPATH=src python examples/write_validation.py
 PYTHONPATH=src pytest -q
 ```
 
@@ -214,8 +213,8 @@ The exact cross-project boundary is documented in
 | Project | Role |
 | --- | --- |
 | Flat-Torus Geodesic Reference | Exact flat geometry, equivalence, and spaces of shapes. |
-| [Curved-Surface Geodesic Sensitivity](https://github.com/giasonpooni/Curved-Surface-Geodesic-Sensitivity-Runtime) | Numerical companion: sensitivity of nearby geodesics and path-tolerance applications. |
-| [Construction State Estimator](https://github.com/giasonpooni/Construction-State-Estimator-for-BIM) | Consumer of report digests via the experiment harness. |
+| [Curved Surface Runtime](https://github.com/giasonpooni/Curved-Surface-Runtime) | Numerical companion: sensitivity of nearby geodesics and path-tolerance applications. |
+| [State Estimator for BIM](https://github.com/giasonpooni/State-Estimator-for-BIM) | Consumer of report digests via the existing CSE experiment harness. |
 
 Contributor invariants are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
