@@ -1,4 +1,25 @@
-# Flat-Torus Geodesic Reference
+# Periodic Space
+
+**Trace wraparound paths and compare equivalent representations of flat periodic spaces.**
+
+| NET micro-tool | Identity and scope |
+| --- | --- |
+| User-facing name | **Periodic Space** |
+| Proposed NET operation family | `geometry.periodic` |
+| Implementation repository | `Flat-Torus-Geodesic-Reference` |
+| Existing provider and import | Flat-Torus Geodesic Reference; `flat_torus` |
+| Current boundary | Area-one flat two-dimensional tori, lattice representations, integer windings and geodesic reference checks |
+
+`geometry.periodic` is the agreed NET-facing discovery name, not a newly
+implemented command. Use the existing library and examples below. The name does
+not imply support for arbitrary periodic worlds, higher-dimensional lattices or
+curved doughnut geometry. **Surface Path** and **Mesh Path** retain their separate
+curved-surface and mesh-geodesic responsibilities.
+
+NET owns session composition and dispatch; this provider owns its reference
+geometry. Evidence, operation specifications, execution attempts and verification
+records remain distinct. Repository URLs, imports, contracts, retained artifacts
+and licence terms are unchanged.
 
 Part of **Notation Systems' computational instrumentation and evidence infrastructure** for industrial and cyber-physical systems.
 
@@ -213,9 +234,9 @@ The exact cross-project boundary is documented in
 
 | Project | Role |
 | --- | --- |
-| Flat-Torus Geodesic Reference | Exact flat geometry, equivalence, and spaces of shapes. |
-| [Curved Surface Runtime](https://github.com/giasonpooni/Curved-Surface-Runtime) | Numerical companion: sensitivity of nearby geodesics and path-tolerance applications. |
-| [State Estimator for BIM](https://github.com/giasonpooni/State-Estimator-for-BIM) | Consumer of report digests via the existing CSE experiment harness. |
+| Periodic Space / Flat-Torus Geodesic Reference | Exact flat geometry, equivalence, and spaces of shapes. |
+| [Surface Path / Curved Surface Runtime](https://github.com/giasonpooni/Curved-Surface-Runtime) | Numerical companion: sensitivity of nearby geodesics and path-tolerance applications. |
+| [State Estimator](https://github.com/giasonpooni/State-Estimator-for-BIM) | Consumer of report digests via the existing CSE experiment harness. |
 
 Contributor invariants are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
