@@ -23,7 +23,7 @@ and licence terms are unchanged.
 
 Part of **Notation Systems Inc's computational instrumentation and evidence infrastructure** for industrial and cyber-physical systems.
 
-[Notations Engineering Terminal (CIW)](https://github.com/giasonpooni/Notations-Engineering-Terminal) · [Stack map](https://github.com/giasonpooni/Notations-Engineering-Terminal/blob/main/docs/STACK.md) · [Component role and interfaces](docs/STACK_ROLE.md)
+[Notations Engineering Terminal (CIW)](https://github.com/atomtrapping/Notations-Systems-Terminal) · [Stack map](https://github.com/atomtrapping/Notations-Systems-Terminal/blob/main/docs/STACK.md) · [Component role and interfaces](docs/STACK_ROLE.md)
 
 An exact computational reference for area-one flat tori, geodesic trajectories,
 closed-loop lengths, and invariance under changes of lattice representation.
@@ -73,7 +73,7 @@ TAU["Shape parameter tau"] --> L["Area-one lattice"]
 
 Solid arrows show implemented algebra, trajectory construction and reference checks. A lattice-basis change moves winding labels with the representation. The metric belongs to the identified flat parallelogram; a curved doughnut rendering is not the underlying geometry. Exact formulas are evaluated numerically with the documented checks.
 
-[Instrumentation diagram atlas](https://github.com/giasonpooni/Notations-Engineering-Terminal/blob/main/docs/DIAGRAMS.md).
+[Instrumentation diagram atlas](https://github.com/atomtrapping/Notations-Systems-Terminal/blob/main/docs/DIAGRAMS.md).
 
 ## What is delivered
 
@@ -143,7 +143,7 @@ Python 3.12 or 3.13 and NumPy are required. [uv](https://docs.astral.sh/uv/)
 is the supported runner; a plain virtual environment also works.
 
 ```bash
-git clone https://github.com/giasonpooni/Flat-Torus-Geodesic-Reference.git
+git clone https://github.com/atomtrapping/Notations-Periodic-Space.git
 cd Flat-Torus-Geodesic-Reference
 uv run --python 3.13 python examples/quickstart.py
 uv run --python 3.13 python examples/fold.py
@@ -249,8 +249,8 @@ The exact cross-project boundary is documented in
 | Project | Role |
 | --- | --- |
 | Periodic Space / Flat-Torus Geodesic Reference | Exact flat geometry, equivalence, and spaces of shapes. |
-| [Surface Path / Curved Surface Runtime](https://github.com/giasonpooni/Curved-Surface-Runtime) | Numerical companion: sensitivity of nearby geodesics and path-tolerance applications. |
-| [State Estimator](https://github.com/giasonpooni/State-Estimator-for-BIM) | Consumer of report digests via the existing CSE experiment harness. |
+| [Surface Path / Curved Surface Runtime](https://github.com/atomtrapping/Notations-Surface-RunTime) | Numerical companion: sensitivity of nearby geodesics and path-tolerance applications. |
+| [State Estimator](https://github.com/atomtrapping/Notations-Estimator-for-BIM) | Consumer of report digests via the existing CSE experiment harness. |
 
 Contributor invariants are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
