@@ -21,7 +21,7 @@ geometry. Evidence, operation specifications, execution attempts and verificatio
 records remain distinct. Repository URLs, imports, contracts, retained artifacts
 and licence terms are unchanged.
 
-Part of **Notation Systems' computational instrumentation and evidence infrastructure** for industrial and cyber-physical systems.
+Part of **Notation Systems Inc's computational instrumentation and evidence infrastructure** for industrial and cyber-physical systems.
 
 [Notations Engineering Terminal (CIW)](https://github.com/giasonpooni/Notations-Engineering-Terminal) · [Stack map](https://github.com/giasonpooni/Notations-Engineering-Terminal/blob/main/docs/STACK.md) · [Component role and interfaces](docs/STACK_ROLE.md)
 
@@ -38,6 +38,18 @@ The organizing question is:
 
 > What belongs to the underlying mathematical object, what belongs to its
 > representation, and what changes when the object itself changes?
+
+## Organization
+
+**Notation Systems Inc** is the parent organization.
+
+| Division | Focus |
+| --- | --- |
+| **Notations Gaming** | Games, graphics and interactive worlds. |
+| **Notations Manufacturing** | Industrial design, materials and manufacturing systems. |
+| **Notations Laboratories** | Research, scientific computing, simulation and experimental validation. |
+
+This repository contributes periodic geometry and simulation tools to **Notations Laboratories**, supporting scientific and interactive applications across the divisions.
 
 ## Object and representation
 
