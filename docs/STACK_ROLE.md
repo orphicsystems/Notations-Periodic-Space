@@ -1,7 +1,7 @@
 # Flat Torus Geodesic Reference in the instrumentation stack
 
 Notation Systems develops computational instrumentation and evidence infrastructure for industrial and cyber-physical systems.
-This component owns **exact flat-geometry reference and representation invariants**. The [stack map](https://github.com/giasonpooni/Computational-Instrumentation-Workbench/blob/main/docs/STACK.md) locates all public components and distinguishes implemented paths from specifications and scaffolds.
+This component owns **exact flat-geometry reference and representation invariants**. The [stack map](https://github.com/atomtrapping/Notations-Systems-Terminal/blob/main/docs/STACK.md) locates all public components and distinguishes implemented paths from specifications and scaffolds.
 
 ## Current boundary
 
@@ -33,7 +33,7 @@ TAU["Shape and area normalization"] --> L["Declared lattice"]
 
 Solid arrows show local artifact construction; dotted arrows mark documented cross-repository boundaries. The companion may consume curvature and arclength as a numerical reference, but closure follows from the quotient and winding data, not from zero curvature alone. This artifact carries flat geometry, not a measured covariance, Jacobi solution or physical validation claim.
 
-[Instrumentation diagram atlas](https://github.com/giasonpooni/Computational-Instrumentation-Workbench/blob/main/docs/DIAGRAMS.md).
+[Instrumentation diagram atlas](https://github.com/atomtrapping/Notations-Systems-Terminal/blob/main/docs/DIAGRAMS.md).
 
 ## Interoperability
 

@@ -2,13 +2,27 @@
 
 **Trace wraparound paths and compare equivalent representations of flat periodic spaces.**
 
-## Notation Systems and this reference
+## Organization
+
+**Notation Systems Inc** is the parent organization: a scientific computing and systems engineering company developing computational instruments, software and interactive environments for understanding and building physical and virtual systems.
+
+The company's development direction connects measurement, state estimation and sensor fusion, scientific modelling, simulation and execution, from materials and machines to interactive worlds.
+
+| Division | Focus |
+| --- | --- |
+| **Notations Gaming** | Games, graphics, world building, interactive environments and gameplay simulation. |
+| **Notations Manufacturing** | Design, machinery integration, process development, fabrication and production systems. |
+| **Notations Laboratories** | Research and experimental validation in scientific computing, measurement, physics and chemistry modelling, materials and simulation. |
+
+**Repository role:** Periodic Space contributes flat two dimensional torus geometry, representation comparisons and geodesic reference checks to **Notations Laboratories**. These bounded mathematical tools can inform scientific and interactive simulation development. Interactive applications retain their own state; geometry computations alone do not validate a physical model.
+
+## Instrument role
 
 **Notation Systems develops evidence-backed industrial intelligence and computational instrumentation, connecting domain expertise and observations to bounded, inspectable work.** Its domains remain **PAYLOAD** (physical operations, facilities, materials and logistics, including Caravan), **LANDSHARK** (land/site and spatial constraints), and **TRADEWIND** (contracts, prices and exposure). PayloadOS/ESM govern industrial evidence/state; Dossier Services packages scoped service outputs.
 
-This independently usable reference supplies **flat periodic geometry and representation-invariance checks**. [Notations Systems Terminal (NET)](https://github.com/giasonpooni/Notations-Systems-Terminal) coordinates typed investigations without absorbing the mathematics or altering `flat_torus` identities. Typed composition must respect the declared metric, shape, winding labels and representation; an interface match does not establish mathematical or physical equivalence.
+This independently usable reference supplies **flat periodic geometry and representation-invariance checks**. [Notations Systems Terminal (NET)](https://github.com/atomtrapping/Notations-Systems-Terminal) coordinates typed investigations without absorbing the mathematics or altering `flat_torus` identities. Typed composition must respect the declared metric, shape, winding labels and representation; an interface match does not establish mathematical or physical equivalence.
 
-The intended expertise-amplification path is **expert input → reviewed specification → bounded execution → observations and checks → authorized integration/release**. Manufacturing, robotics, materials, GIS/remote sensing, DSP and analytics are workload families, not completed integrations. Cartesian Graphics is the firm's games/graphics/physics/simulation label; 1792 is a reference production workload, not a reason to treat arbitrary game worlds as flat tori. Evidence, operation, execution and verification remain separate. General capture/rebuild/agent-container work remains a target; logical containers are not OS security sandboxes. Existing formulas, numerical limits, APIs and MIT terms are unchanged. Evaluate accepted useful work alongside human effort, cost, rework and domain-specific validation.
+The intended expertise-amplification path is **expert input → reviewed specification → bounded execution → observations and checks → authorized integration/release**. Manufacturing, robotics, materials, GIS/remote sensing, DSP and analytics are workload families, not completed integrations. Notations Gaming is the firm's games/graphics/physics/simulation label; 1792 is a reference production workload, not a reason to treat arbitrary game worlds as flat tori. Evidence, operation, execution and verification remain separate. General capture/rebuild/agent-container work remains a target; logical containers are not OS security sandboxes. Existing formulas, numerical limits, APIs and MIT terms are unchanged. Evaluate accepted useful work alongside human effort, cost, rework and domain-specific validation.
 
 | NET micro-tool | Identity and scope |
 | --- | --- |
@@ -31,7 +45,7 @@ and licence terms are unchanged.
 
 Part of **Notation Systems' computational instrumentation and evidence infrastructure** for industrial and cyber-physical systems.
 
-[Notations Engineering Terminal (CIW)](https://github.com/giasonpooni/Notations-Engineering-Terminal) · [Stack map](https://github.com/giasonpooni/Notations-Engineering-Terminal/blob/main/docs/STACK.md) · [Component role and interfaces](docs/STACK_ROLE.md)
+[Notations Engineering Terminal (CIW)](https://github.com/atomtrapping/Notations-Systems-Terminal) · [Stack map](https://github.com/atomtrapping/Notations-Systems-Terminal/blob/main/docs/STACK.md) · [Component role and interfaces](docs/STACK_ROLE.md)
 
 An exact computational reference for area-one flat tori, geodesic trajectories,
 closed-loop lengths, and invariance under changes of lattice representation.
@@ -67,7 +81,7 @@ TAU["Shape parameter tau"] --> L["Area-one lattice"]
 
 Solid arrows show implemented algebra, trajectory construction and reference checks. A lattice-basis change moves winding labels with the representation. The metric belongs to the identified flat parallelogram; a curved doughnut rendering is not the underlying geometry. Exact formulas are evaluated numerically with the documented checks.
 
-[Instrumentation diagram atlas](https://github.com/giasonpooni/Notations-Engineering-Terminal/blob/main/docs/DIAGRAMS.md).
+[Instrumentation diagram atlas](https://github.com/atomtrapping/Notations-Systems-Terminal/blob/main/docs/DIAGRAMS.md).
 
 ## What is delivered
 
@@ -137,7 +151,7 @@ Python 3.12 or 3.13 and NumPy are required. [uv](https://docs.astral.sh/uv/)
 is the supported runner; a plain virtual environment also works.
 
 ```bash
-git clone https://github.com/giasonpooni/Flat-Torus-Geodesic-Reference.git
+git clone https://github.com/atomtrapping/Flat-Torus-Geodesic-Reference.git
 cd Flat-Torus-Geodesic-Reference
 uv run --python 3.13 python examples/quickstart.py
 uv run --python 3.13 python examples/fold.py
@@ -243,8 +257,8 @@ The exact cross-project boundary is documented in
 | Project | Role |
 | --- | --- |
 | Periodic Space / Flat-Torus Geodesic Reference | Exact flat geometry, equivalence, and spaces of shapes. |
-| [Surface Path / Curved Surface Runtime](https://github.com/giasonpooni/Curved-Surface-Runtime) | Numerical companion: sensitivity of nearby geodesics and path-tolerance applications. |
-| [State Estimator](https://github.com/giasonpooni/State-Estimator-for-BIM) | Consumer of report digests via the existing CSE experiment harness. |
+| [Surface Path / Curved Surface Runtime](https://github.com/atomtrapping/Notations-Surface-RunTime) | Numerical companion: sensitivity of nearby geodesics and path-tolerance applications. |
+| [State Estimator](https://github.com/atomtrapping/Notations-Estimator-for-BIM) | Consumer of report digests via the existing CSE experiment harness. |
 
 Contributor invariants are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
